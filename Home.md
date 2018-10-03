@@ -1,0 +1,1 @@
+The LGS or Logic Gate Simulator will help programmers map concept maps with a easy to use, intuitive design. The program needs to be done by October 15th.
